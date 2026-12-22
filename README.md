@@ -22,7 +22,7 @@ Hi! I am Bakhish, a Full Stack developer and a master's student in Business Anal
 ### 📈 GitHub Activity Graph:
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=baxis00h4532&theme=tokyo-night&area=true&hide_border=true" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=baxis00h4532&theme=tokyonight" width="100%" />
 </p>
 
 <p align="center">
